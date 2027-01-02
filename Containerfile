@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 # renovate: datasource=docker depName=quay.io/fedora/fedora-bootc
-ARG BASE_IMAGE=quay.io/fedora/fedora-bootc:44@sha256:da1bc97f45fc86d76f3c7b4e3a0d7f4ec5e2797b80ea1205178e79cc6fce4bad
+ARG BASE_IMAGE=quay.io/fedora/fedora-bootc:44@sha256:d4b6076967b69a87756708929016f5d9a491a0fe343b59b9a8a234a42479c54e
 
 # renovate: datasource=docker depName=golang
 ARG GOLANG_IMAGE=golang:1.27@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a
